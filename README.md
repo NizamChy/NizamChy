@@ -107,6 +107,30 @@
 | [Nexa Chat](https://github.com/NizamChy/nexa-chat) | Real-time chat app | Next.js, Socket.IO, TanStack Query, TypeScript |
 | [Villa of Summer](https://villa-of-summer.netlify.app/) | Villa rental landing page with city search, date and guest pickers | React, Tailwind CSS, DaisyUI |
 
+## Experience
+
+**Software Engineer** @ [Tenels](https://tenels.com) · Dhaka · _Jul 2026 – Present_
+- Build AI-driven full-stack software end to end, from AI-powered features and APIs to production-ready web apps.
+
+**Software QA Engineer** @ [Falaq Food](https://falaqfood.com) · Mohammadpur, Dhaka · _Jul 2026 – Present_
+- Automated end-to-end tests for the customer site and admin panel with Playwright, running in CI via GitHub Actions.
+- Manual, regression and API testing (Postman); report and track bugs through to release.
+
+**Front-end Developer** @ NoTension · Muradpur, Chattogram · _Dec 2024 – Jun 2026_ · [web app](https://notension-web.vercel.app) · [Play Store](https://play.google.com/store/apps/details?id=com.bitsnotension)
+- Built the entire multi-service marketplace web app single-handedly (grocery, medicine, food, fashion, doctors, local services) with Next.js 16, React 19, TypeScript and Tailwind CSS 4.
+- Moved state and data handling to Zustand and TanStack Query with Zod-validated API contracts; added a Hono + Drizzle ORM backend (Neon PostgreSQL/PostGIS, Better Auth) in a Turborepo monorepo, tested with Vitest and Playwright.
+
+**Jr. Software Developer** @ [mPair Technologies](https://mpairtech.com) · Golpahar More, Chattogram · _Apr 2024 – Nov 2024_
+- Built and shipped client web apps end to end:
+  [Dubai Curtain Blinds](https://dubaicurtainblinds.com) (product showcase),
+  [Minerva Healthcare](https://minerva-healthcare-client.vercel.app) (medical tourism),
+  [Emedi Pharma](https://emedipharma.com.bd) (pharmacy e-commerce),
+  [Aromo Health RX](https://rx.aromohealth.com) (prescriptions & appointments).
+- Tech: Next.js, React, Node.js, Express.js, MySQL, MongoDB, Prisma, Tailwind CSS, Headless UI.
+
+**Intern Scrum Leader & Developer Team Lead** @ Programming Hero · Endgame · _Jan 2024 – Mar 2024_
+- Led daily scrums, sprint planning and a developer team on a MERN team project.
+
 ## GitHub stats
 
 <p align="center">
